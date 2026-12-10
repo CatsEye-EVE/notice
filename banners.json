@@ -1,0 +1,96 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "name": "슬민",
+   "img": "assets/banners/seulmin3.webp",
+   "url": "https://gall.dcinside.com/eveonline/392686",
+   "langs": [
+    "ko"
+   ]
+  },
+  {
+   "name": "Cat's Eye",
+   "img": "assets/banners/ad-here-ko.webp",
+   "url": "mailto:evecatseye@gmail.com?subject=Cat%27s%20Eye%20banner",
+   "langs": [
+    "ko"
+   ]
+  },
+  {
+   "name": "Cat's Eye",
+   "img": "assets/banners/ad-here-en.webp",
+   "url": "mailto:evecatseye@gmail.com?subject=Cat%27s%20Eye%20banner",
+   "langs": [
+    "en"
+   ]
+  },
+  {
+   "name": "Cat's Eye",
+   "img": "assets/banners/ad-here-ru.webp",
+   "url": "mailto:evecatseye@gmail.com?subject=Cat%27s%20Eye%20banner",
+   "langs": [
+    "ru"
+   ]
+  },
+  {
+   "name": "Cat's Eye",
+   "img": "assets/banners/ad-here-ja.webp",
+   "url": "mailto:evecatseye@gmail.com?subject=Cat%27s%20Eye%20banner",
+   "langs": [
+    "ja"
+   ]
+  },
+  {
+   "name": "Cat's Eye",
+   "img": "assets/banners/ad-here-de.webp",
+   "url": "mailto:evecatseye@gmail.com?subject=Cat%27s%20Eye%20banner",
+   "langs": [
+    "de"
+   ]
+  },
+  {
+   "name": "Cat's Eye",
+   "img": "assets/banners/ad-here-es.webp",
+   "url": "mailto:evecatseye@gmail.com?subject=Cat%27s%20Eye%20banner",
+   "langs": [
+    "es"
+   ]
+  },
+  {
+   "name": "Cat's Eye",
+   "img": "assets/banners/ad-here-fr.webp",
+   "url": "mailto:evecatseye@gmail.com?subject=Cat%27s%20Eye%20banner",
+   "langs": [
+    "fr"
+   ]
+  }
+ ],
+ "notices": [
+  {
+   "id": "patch-3.3.0",
+   "title": {
+    "ko": "Cat's Eye 3.3.0 · 경유지, 회피 확장, 라이트 테마",
+    "en": "Cat's Eye 3.3.0 · Stops, wider avoid list, light theme",
+    "ru": "Cat's Eye 3.3.0 · Промежуточные точки, избегание, светлая тема",
+    "ja": "Cat's Eye 3.3.0 · 経由地、回避の拡張、ライトテーマ",
+    "de": "Cat's Eye 3.3.0 · Zwischenstopps, mehr Meiden, helles Thema",
+    "es": "Cat's Eye 3.3.0 · Paradas, más formas de evitar, tema claro",
+    "fr": "Cat's Eye 3.3.0 · Étapes, plus de choses à éviter, thème clair"
+   },
+   "text": {
+    "ko": "· 경로에 경유지를 20곳까지 넣을 수 있습니다. '최적 순서'를 누르면 점프가 가장 적은 순서로 바꿉니다. 점프 경로도 같은 경유지를 씁니다\n· 우클릭으로 성좌나 지역을 통째로 피하고, 로섹 전체·널섹 전체도 버튼 하나로 뺍니다. 경로 네모를 우클릭해도 같은 메뉴가 열립니다\n· 로컬 인텔에서 버튼을 누르면 랜서 드레드노트를 타는 파일럿과 점프 프레이터를 잡은 파일럿을 zKillboard 기록으로 골라냅니다. 하이섹의 점프 프레이터에게는 하이섹 게이트만 타고 갈 수 있는 점프 지점을 보여 줍니다\n· 큰 전투 알림 기준을 직접 정할 수 있고, 로그인하면 호가창에 내 오더가 표시됩니다. 설정에 라이트 테마와 마우스 휠 줌 방향 반대로가 생겼습니다",
+    "en": "· Routes take up to 20 stops. Best order sorts them for the fewest jumps. Jump routes use the same stops\n· Right-click avoids a whole constellation or region, and one switch each keeps routes out of all lowsec or all nullsec. Right-click works on the route squares too\n· Local intel can check pilots on zKillboard for Lancer Dreadnoughts and jump freighter kills. A jump freighter in highsec gets the systems one jump from the target that it reaches through highsec gates only\n· Big fight alerts take your own ship count and ISK value, and with login your orders are marked in the order book. Settings has a Light theme and inverted wheel zoom",
+    "ru": "· В маршрут можно добавить до 20 промежуточных точек. «Лучший порядок» расставляет их на наименьшее число прыжков. Маршруты прыжков используют те же точки\n· Правый клик убирает из маршрутов целое созвездие или регион, а отдельные переключатели убирают весь лоусек или все нули. Правый клик работает и на квадратах маршрута\n· Разведка по локалу проверяет пилотов на zKillboard: кто летает на дредноутах-лансерах и кто сбивал джамп-фрейтеры. Джамп-фрейтер в хайсеке видит системы в одном прыжке от цели, куда можно дойти только по гейтам хайсека\n· Порог оповещения о крупном бое теперь задаёте вы, а после входа ваши ордера помечены в стакане. В настройках появились светлая тема и инвертированный зум колёсиком",
+    "ja": "· ルートに経由地を20か所まで入れられます。「最短順」でジャンプが最も少ない順に並べ替えます。ジャンプルートも同じ経由地を使います\n· 右クリックでコンステレーションやリージョンごと避けられ、ローセク全体・ヌルセク全体もボタン一つで外せます。ルートの四角も右クリックできます\n· ローカル偵察でボタンを押すと、ランサー攻城艦に乗るパイロットとジャンプドライブ搭載型輸送艦をキルしたパイロットを zKillboard の記録から探します。ハイセクのジャンプドライブ搭載型輸送艦には、ハイセクのゲートだけで行けるジャンプ地点を出します\n· 大規模戦闘の通知の基準を自分で選べ、ログインすると板に自分の注文が出ます。設定にライトテーマとホイールズームの反転が加わりました",
+    "de": "· Routen nehmen bis zu 20 Zwischenstopps. Beste Reihenfolge sortiert sie für die wenigsten Sprünge. Sprungrouten nutzen dieselben Stopps\n· Per Rechtsklick lässt sich eine ganze Konstellation oder Region meiden, je ein Schalter hält Routen aus ganzem Lowsec oder Nullsec heraus. Der Rechtsklick geht auch auf den Quadraten der Route\n· Local-Intel prüft Piloten auf zKillboard auf Lancer-Dreadnoughts und Sprung-Frachter-Kills. Ein Sprung-Frachter im Highsec bekommt die Systeme einen Sprung vom Ziel, die er nur über Highsec-Tore erreicht\n· Die Großkampf-Meldung nimmt eigene Schiffszahl und ISK-Summe, mit Login sind die eigenen Aufträge im Orderbuch markiert. Die Einstellungen haben ein helles Thema und umgekehrten Mausrad-Zoom",
+    "es": "· Las rutas admiten hasta 20 paradas. Mejor orden las ordena para el menor número de saltos. Las rutas de salto usan las mismas paradas\n· Con clic derecho se evita una constelación o región entera, y un interruptor deja fuera todo lowsec o todo nullsec. El clic derecho funciona también en los cuadros de la ruta\n· Intel de local comprueba pilotos en zKillboard: quién vuela superacorazados lancer y quién ha destruido cargueros de salto. Un carguero de salto en highsec recibe los sistemas a un salto del destino a los que llega solo por portales de highsec\n· El aviso de gran combate admite tu propio número de naves y cifra de ISK, y con sesión iniciada tus órdenes se marcan en el libro de órdenes. Ajustes tiene un tema Claro y el zoom de la rueda invertido",
+    "fr": "· Les itinéraires acceptent jusqu’à 20 étapes. Meilleur ordre les trie pour le moins de sauts. Les itinéraires de saut utilisent les mêmes étapes\n· Un clic droit évite toute une constellation ou région, et un interrupteur tient les itinéraires hors de tout le lowsec ou de tout le nullsec. Le clic droit marche aussi sur les carrés de l’itinéraire\n· Intel du local vérifie les pilotes sur zKillboard : qui vole en supercuirassé lancier et qui a détruit des transports de fret hyperspatiaux. Un transport de fret hyperspatial en highsec reçoit les systèmes à un saut de la cible qu’il atteint par des portails de highsec seulement\n· L’alerte de gros combat prend votre propre nombre de vaisseaux et valeur en ISK, et une fois connecté, vos ordres sont marqués dans le carnet d’ordres. Les réglages ont un thème Clair et le zoom à la molette inversé"
+   },
+   "url": "https://catseye-eve.github.io/CatsEye/guide.html#route"
+  }
+ ],
+ "report": {
+  "key": "005997ee-a6e3-4e4b-b5a7-2b87d8e1a23f"
+ }
+}
