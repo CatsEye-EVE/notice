@@ -124,26 +124,26 @@
  ],
  "notices": [
   {
-   "id": "patch-4.0.2",
+   "id": "patch-4.2.3",
    "title": {
-    "ko": "Cat's Eye 4.0.2 · 지도에서 전투 팝업 닫기",
-    "en": "Cat's Eye 4.0.2 · Dismiss fight popups on the map",
-    "ru": "Cat's Eye 4.0.2 · Закрытие сводок о боях на карте",
-    "ja": "Cat's Eye 4.0.2 · マップ上の戦闘ポップアップを閉じる機能",
-    "de": "Cat's Eye 4.0.2 · Kampffenster auf der Karte schließen",
-    "es": "Cat's Eye 4.0.2 · Cierra los avisos de combate del mapa",
-    "fr": "Cat's Eye 4.0.2 · Fermer les résumés de combat sur la carte"
+    "ko": "Cat's Eye 4.2.3 · 요청 제한 덜 걸리게, Nexum 가져오기 수정",
+    "en": "Cat's Eye 4.2.3 · Fewer rate limits, Nexum import fixed",
+    "ru": "Cat's Eye 4.2.3 · Реже лимит запросов, исправлен импорт Nexum",
+    "ja": "Cat's Eye 4.2.3 · リクエスト制限の緩和とNexum取り込みの修正",
+    "de": "Cat's Eye 4.2.3 · Seltener Anfragelimits, Nexum-Import behoben",
+    "es": "Cat's Eye 4.2.3 · Menos límites de peticiones e importación de Nexum corregida",
+    "fr": "Cat's Eye 4.2.3 · Moins de limites de requêtes, import Nexum corrigé"
    },
    "text": {
-    "ko": "전투 팝업 오른쪽 위의 ×를 누르면 확대 없이 가려진 성계를 선택할 수 있습니다. 실시간 데이터가 갱신돼도 닫은 팝업은 다시 뜨지 않으며, 전투 중인 성계를 누르면 상세 정보를 볼 수 있습니다.",
-    "en": "Click or tap × in the top right of a fight popup to select systems behind it without zooming in. The popup stays closed as live data updates. Select the fight system to see the details.",
-    "ru": "Нажмите × в правом верхнем углу сводки, чтобы выбрать систему под ней без увеличения масштаба. При обновлении данных сводка останется закрытой. Выберите систему, где идёт бой, чтобы увидеть подробности.",
-    "ja": "戦闘ポップアップ右上の × を押すと、マップを拡大せずに隠れていた星系を選べます。データが更新されても閉じたままです。戦闘中の星系を選ぶと詳細を確認できます。",
-    "de": "Klicke oder tippe oben rechts im Kampffenster auf ×, um verdeckte Systeme ohne Zoomen auszuwählen. Das Fenster bleibt bei Live-Updates geschlossen. Wähle das umkämpfte System aus, um Details zu sehen.",
-    "es": "Pulsa la × de la esquina superior derecha del aviso de combate para seleccionar los sistemas ocultos sin ampliar el mapa. El aviso seguirá cerrado cuando se actualicen los datos. Selecciona el sistema donde se libra el combate para ver los detalles.",
-    "fr": "Appuyez sur la croix × en haut à droite du résumé de combat pour sélectionner les systèmes masqués sans zoomer. Le résumé reste fermé quand les données sont actualisées. Sélectionnez le système où se déroule le combat pour en voir les détails."
+    "ko": "· 실시간 킬에 뜬 전투 리포트는 zKillboard에 다시 묻지 않아 요청 제한에 훨씬 덜 걸려요\n· Nexum 파일을 가져오면 연결이 다 막히던 문제를 고쳤고, 체인 탭에서 가져오면 체인 지도에 그려져요",
+    "en": "· Fight reports from the live kill feed no longer ask zKillboard again, so rate limits are much rarer\n· Nexum imports no longer refuse every connection, and importing from the Chain tab draws them on the chain map",
+    "ru": "· Отчёты о боях из ленты в реальном времени больше не запрашивают zKillboard повторно, лимит срабатывает гораздо реже\n· Импорт из Nexum больше не отклоняет все связи, а на вкладке «Цепь» он рисует карту цепи",
+    "ja": "· リアルタイムキルの戦闘レポートはzKillboardに再度問い合わせないため、制限にかかりにくくなりました\n· Nexumの取り込みで接続がすべて拒否される問題を修正し、チェーンタブから取り込むとチェーンマップに描かれます",
+    "de": "· Kampfberichte aus dem Live-Kill-Feed fragen zKillboard nicht erneut ab, Anfragelimits sind viel seltener\n· Nexum-Importe lehnen nicht mehr jede Verbindung ab und erscheinen beim Import im Ketten-Tab auf der Kettenkarte",
+    "es": "· Los informes de combate del feed en directo ya no vuelven a consultar zKillboard, así que el límite salta mucho menos\n· La importación de Nexum ya no rechaza todas las conexiones y, desde la pestaña Cadena, se dibuja en el mapa de cadena",
+    "fr": "· Les rapports de combat du flux en direct ne réinterrogent plus zKillboard, la limite de requêtes devient rare\n· Les imports Nexum ne refusent plus toutes les connexions et, depuis l’onglet Chaîne, s’affichent sur la carte de chaîne"
    },
-   "url": "https://github.com/CatsEye-EVE/CatsEye/releases/tag/v4.0.2"
+   "url": "https://github.com/CatsEye-EVE/CatsEye/releases/tag/v4.2.3"
   }
  ],
  "report": {
