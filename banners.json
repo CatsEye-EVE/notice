@@ -152,6 +152,13 @@
    "name": "de In",
    "tier": "VIP",
    "from": "2026-12-23"
+  },
+  {
+   "kind": "character",
+   "id": 2116016649,
+   "name": "HARUSARI",
+   "tier": "VIP",
+   "from": "2026-12-23"
   }
  ]
 }
