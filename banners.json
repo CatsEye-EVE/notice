@@ -131,8 +131,9 @@
    "kind": "alliance",
    "id": 99012067,
    "name": "United Cats",
-   "tier": "VIP",
-   "from": "2026-12-23"
+   "tier": "Obsidian",
+   "from": "2026-12-23",
+   "until": "2036-12-22"
   },
   {
    "kind": "character",
