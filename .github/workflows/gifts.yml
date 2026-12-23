@@ -4,6 +4,8 @@ name: Supporters
 # owner window (tools/gift-bot.js in CatsEye-EVE/CatsEye; what it does and keeps is described there). EVE refreshes the wallet
 # record once an hour too, so a gift is usually registered within one to two hours. Nothing happens until the secret EVE_WALLET is
 # set: the owner window makes its value. A run that fails means that EVE refused that login.
+# The hour is kept by timer.yml, which this workflow starts at its end. GitHub's own schedule started none of the first
+# runs (2026-12-23, three hours in a row), so it only gets a chain going again that has stopped.
 on:
   schedule:
     - cron: '23 * * * *'   # not on the hour, when GitHub is busiest
@@ -34,3 +36,16 @@ jobs:
           EVE_SKIP: ${{ secrets.EVE_SKIP }}
           GITHUB_TOKEN: ${{ github.token }}
         run: if [ -f tools/gift-bot.js ]; then node tools/gift-bot.js; else echo "Not released yet."; fi
+
+  next:
+    needs: gifts
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write   # gh workflow run
+    steps:
+      - name: Start the timer for the next check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run timer.yml --ref main -R "$GITHUB_REPOSITORY"
