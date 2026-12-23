@@ -120,6 +120,16 @@
    "langs": [
     "fr"
    ]
+  },
+  {
+   "name": "NOIR",
+   "img": "assets/banners/noir-tqivjz.webp",
+   "url": "https://discord.gg/YzR7C5cPgp",
+   "langs": [
+    "en"
+   ],
+   "from": "2026-12-24",
+   "until": "2030-12-24"
   }
  ],
  "notices": [],
