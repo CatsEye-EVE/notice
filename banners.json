@@ -134,6 +134,17 @@
    "tier": "Obsidian",
    "from": "2026-12-23",
    "until": "2036-12-22"
+  },
+  {
+   "kind": "character",
+   "id": 2123197173,
+   "name": "Meowing",
+   "tier": "Ruby",
+   "from": "2026-12-23",
+   "until": "2027-01-22",
+   "pay": [
+    26416113445
+   ]
   }
  ]
 }
