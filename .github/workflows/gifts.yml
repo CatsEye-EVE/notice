@@ -1,0 +1,36 @@
+name: Supporters
+
+# Every 5 minutes: new ISK sent to the owner's character is registered in banners.json ("unlimited"), with the rules of the
+# owner window (tools/gift-bot.js in CatsEye-EVE/CatsEye; what it does and keeps is described there). EVE refreshes the wallet
+# record once an hour, so a gift is usually registered within about an hour. Nothing happens until the secret EVE_WALLET is
+# set: the owner window makes its value. A run that fails means that EVE refused that login.
+on:
+  schedule:
+    - cron: '2-59/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gifts
+  cancel-in-progress: false
+
+jobs:
+  gifts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: CatsEye-EVE/CatsEye
+          persist-credentials: false
+          sparse-checkout: |
+            app
+            tools
+      - name: Read the wallet and register new gifts
+        env:
+          EVE_WALLET: ${{ secrets.EVE_WALLET }}
+          EVE_SKIP: ${{ secrets.EVE_SKIP }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: if [ -f tools/gift-bot.js ]; then node tools/gift-bot.js; else echo "Not released yet."; fi
