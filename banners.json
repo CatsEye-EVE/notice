@@ -148,5 +148,15 @@
  ],
  "report": {
   "key": "005997ee-a6e3-4e4b-b5a7-2b87d8e1a23f"
- }
+ },
+ "unlimited": [
+  {
+   "kind": "alliance",
+   "id": 99012067,
+   "name": "United Cats",
+   "tier": "Obsidian",
+   "from": "2026-12-23",
+   "until": "2036-12-22"
+  }
+ ]
 }
