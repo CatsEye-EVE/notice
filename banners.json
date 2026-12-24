@@ -176,6 +176,17 @@
    "tier": "VIP",
    "from": "2026-12-23",
    "until": "2027-01-22"
+  },
+  {
+   "kind": "character",
+   "id": 2116202300,
+   "name": "MEWGAMEWGAMEWGAMEWGA",
+   "tier": "Ruby",
+   "from": "2026-12-24",
+   "until": "2033-05-23",
+   "pay": [
+    26420406260
+   ]
   }
  ]
 }
