@@ -106,14 +106,6 @@
    ]
   },
   {
-   "name": "Cat's Eye",
-   "img": "assets/banners/ad-here-es.webp",
-   "url": "mailto:evecatseye@gmail.com?subject=Cat%27s%20Eye%20banner",
-   "langs": [
-    "es"
-   ]
-  },
-  {
    "name": "NOIR",
    "img": "assets/banners/noir-tqivjz.webp",
    "url": "https://discord.gg/YzR7C5cPgp",
@@ -122,6 +114,14 @@
    ],
    "from": "2026-12-23",
    "until": "2030-12-24"
+  },
+  {
+   "name": "Cat's Eye",
+   "img": "assets/banners/ad-here-es.webp",
+   "url": "mailto:evecatseye@gmail.com?subject=Cat%27s%20Eye%20banner",
+   "langs": [
+    "es"
+   ]
   },
   {
    "name": "Cat's Eye",
